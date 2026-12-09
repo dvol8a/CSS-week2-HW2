@@ -1,0 +1,99 @@
+body{
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 140%;
+}
+
+header{
+  text-align: center;
+  background-color: #29352A;
+  display: grid;
+  place-items: center;
+  height: 550px;
+  border-radius: 25px;
+  padding: 10px;
+}
+
+header a{
+  color: #EBEBEB;
+}
+
+nav{
+  background-color: #ADB8AD;
+  border-radius: 25px;
+  padding: 5px;
+  display: inline-block;
+  width: 80%;
+}
+
+nav a{
+  color: black;
+}
+
+nav img{
+  width: 10%;
+}
+
+main{
+  background-color: #CCDBCD;
+  font-size: 125%;
+  border-radius: 25px;
+  padding: 10px;
+}
+
+footer{
+  background-color: #86A594;
+  font-size: 115%;
+  border-radius: 25px;
+  padding: 10px;
+}
+
+/*
+li{
+  display: inline-block;
+  width: 590px;
+  text-align: center;
+  font-size: 115%;
+  font-variant: small-caps;
+}
+*/
+
+ul {
+  display: grid;
+  justify-content: center;
+  text-align: left;
+  list-style-type: square;
+}
+
+h1{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #EBEBEB;
+}
+
+p{
+  line-height: 200%;
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: center;
+  align-items: center;
+  column-gap: 25px;
+  row-gap: 25px;
+}
+
+.grid img{
+  width: 100%;
+}
+
+.flex{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 20px;
+  row-gap: 20px;
+}
+
+.current{
+  text-transform: uppercase;
+}
